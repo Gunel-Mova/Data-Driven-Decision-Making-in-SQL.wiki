@@ -1,2 +1,1 @@
 Welcome to the Data-Driven-Decision-Making-in-SQL wiki!
-![Movie time poster with cinema elements and banner | About time movie, Hd nature wallpapers, Print planner](https://www.pinterest.com/pin/550494754459238711/)
